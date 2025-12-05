@@ -1,0 +1,6 @@
+main{
+    display: flex;
+    padding: 35px;
+    height: calc(100vh - 205px);
+    gap: 20px;
+}
